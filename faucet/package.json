@@ -1,0 +1,13 @@
+{
+  "name": "reef-faucet",
+  "version": "1.0.0",
+  "private": true,
+  "description": "HTTP faucet for sending native Reef funds to an EVM address on a stable2512 chain",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@polkadot/api": "^16.4.8"
+  }
+}
